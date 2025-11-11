@@ -1,0 +1,2 @@
+for element in range(0, 1100, 100):   #range gibt alle zahlen bis 10 an man kann auch einen Start definieren vor 10 und nach 10 wie viele Zahlen es immer skippen soll z.b (5, 100, 5)--startet von 5 und überspringt immer 5 zahlen
+    print (element)

@@ -1,0 +1,6 @@
+fakultaet = 1
+n = int(input("Bitte geben Sie n ein"))
+
+for i in range(1,n+1):
+    fakultaet = fakultaet *i
+print(fakultaet)

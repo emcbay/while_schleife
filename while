@@ -1,0 +1,8 @@
+counter = 0
+while True:
+    counter +=1
+    if (counter >=20):
+        break
+    if (counter %2==0):
+        continue
+    print(counter, end=", ")
